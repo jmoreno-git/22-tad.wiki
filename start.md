@@ -1,10 +1,10 @@
-# 22-tad. Tècniques avançades de desenvolupament (DAM/DAW).
+# Tècniques avançades de desenvolupament (DAM/DAW).
 
 **Programació del mòdul**
 
 | UF                                                                              | Hores  |
 | ------------------------------------------------------------------------------- | ------ |
-| **UF1. [Tecnologies de programació distribuïda](/docencia/dam/tad/uf1/)**       | **33** |
+| **UF1. [Tecnologies de programació distribuïda](https://github.com/jmoreno-git/22-tad/blob/main/uf1/start.md))**       | **33** |
 | NF1.1 Programació amb patrons de disseny                                        | 15     |
 | NF1.2 Programació d'aplicacions corporatives multinivell                        | 18     |
 | **UF2. [Entorns de programació multiplataforma i web](/docencia/dam/tad/uf2/)** | **33** |
