@@ -33,7 +33,7 @@ Criteris d'avaluació:
 Durada: 15 hores.
 
 1.  [Principals patrons per al desenvolupament
-    d'aplicacions](/docencia/dam/tad/uf1/nf1/) (9 hores)
+    d'aplicacions](22-tad/wiki/uf1nf1-start) (9 hores)
 2.  [Projecte Consolidació de desenvolupament d'aplicacions amb
     patrons](/docencia/dam/tad/projecte/league/servidor) (6 hores)
 
@@ -41,7 +41,7 @@ Durada: 15 hores.
 
 Durada: 18 hores.
 
-1.  [Programació web de servidor en Java](/docencia/dam/tad/uf1/nf2/)
+1.  [Programació web de servidor en Java](https://github.com/jmoreno-git/22-tad/wiki/uf1nf2-start)
     (10 hores)
 2.  [Projecte Consolidació de desenvolupament de J2EE i Serveis
     Web](/docencia/dam/tad/projecte/league/servidor) (6 hores)
